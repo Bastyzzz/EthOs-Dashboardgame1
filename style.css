@@ -1,0 +1,35 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url('background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.overlay {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 16px;
+}
+
+.x-link {
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.x-icon {
+  width: 60px;
+  height: 60px;
+  filter: invert(1);
+  transition: transform 0.2s;
+}
+
+.x-icon:hover {
+  transform: scale(1.1);
+}
